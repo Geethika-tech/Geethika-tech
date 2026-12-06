@@ -28,6 +28,5 @@ I'm a passionate Full Stack Developer with 5 years of experience building modern
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-In htis can you add Python as well in backend please. Also add claude code under tools.
 
 
