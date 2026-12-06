@@ -1,10 +1,12 @@
 
 ## 👋 Hello there! I'm Geethika Pidikiti
 
-I'm a passionate Full Stack Developer with 5 years of experience building modern, scalable web applications. I specialize in **React.js**, **Next.js**, **TypeScript**, **Python**, and **Node.js**, and have hands-on experience deploying cloud-native apps on **AWS**.
+I'm a Senior Software Engineer with 5 years of experience building scalable, high-performance web applications and delivering software solutions. 🛠🧪🫧
+My technical expertise spans modern JavaScript frameworks (React.js and Next.js), TypeScript, Python, with hands-on experience in RESTful API development, database design, and cloud deployments.
 
-🔍 I love solving real-world problems with clean, maintainable code and collaborating closely with cross-functional teams to deliver high-quality products.
+I enjoy building applications from the ground up, creating reusable component architectures, and solving engineering challenges. Beyond coding, I enjoy collaborating with cross-functional teams.
 
+Always happy to connect with fellow developers, technology enthusiasts, and people working on interesting ideas! 💡👥
 
 ## 💻 Tech Stack
 
@@ -19,8 +21,6 @@ I'm a passionate Full Stack Developer with 5 years of experience building modern
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-
 
 ### Database
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
