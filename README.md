@@ -1,5 +1,5 @@
 
-## 👋 Hello there! I'm Geethika
+## 👋 Hello there!
 
 I'm a Senior Software Engineer with 5 years of experience building scalable, high-performance web applications and delivering software solutions. 🛠🧪🫧
 My technical expertise spans modern JavaScript frameworks (React.js and Next.js), TypeScript, Python, with hands-on experience in RESTful API development, database design, and cloud deployments.
